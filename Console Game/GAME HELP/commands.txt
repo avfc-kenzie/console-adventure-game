@@ -1,0 +1,19 @@
+Useful Commands:
+
+- go north/east/south/west
+  - Move between rooms in the above directions (so long as the direction is a valid path)
+
+- use (inventory item)
+  - Use an item in your inventory (find the 'inventory' command below to see the items in your inventory)
+
+- collect (room item)
+  - Pick up a listed item within the room (these items will be listed on the room information above the command prompt)
+
+- talk (character name)
+  - Initiate dialogue with a character within the room (the characters' names will be listed on the room information above the command prompt)
+
+- inventory
+  - View all of the items in your inventory, including their name and description
+
+- exit
+  - Closes down the program
